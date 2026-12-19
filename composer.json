@@ -1,0 +1,42 @@
+{
+    "name": "invaise/invaise-php",
+    "description": "Official invAIse SDK for PHP and Laravel: hosted checkout, licence keys, webhook signatures and the REST API.",
+    "type": "library",
+    "keywords": ["invaise", "checkout", "license", "licence", "license-key", "webhooks", "laravel", "invoicing", "saas"],
+    "homepage": "https://invaise.com/help/developers/sdks/",
+    "license": "MIT",
+    "authors": [{ "name": "StackPros B.V." }],
+    "support": { "issues": "https://github.com/invAIse/invaise-php/issues", "source": "https://github.com/invAIse/invaise-php" },
+    "require": {
+        "php": ">=8.1",
+        "ext-json": "*",
+        "psr/http-client": "^1.0",
+        "psr/http-factory": "^1.0",
+        "psr/http-message": "^1.1 || ^2.0",
+        "php-http/discovery": "^1.19"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0",
+        "nyholm/psr7": "^1.8",
+        "guzzlehttp/guzzle": "^7.8",
+        "orchestra/testbench": "^8.0 || ^9.0 || ^10.0"
+    },
+    "suggest": {
+        "guzzlehttp/guzzle": "A PSR-18 HTTP client (Laravel already has it)",
+        "illuminate/support": "For the Laravel service provider, facade and webhook middleware"
+    },
+    "autoload": { "psr-4": { "Invaise\\": "src/" } },
+    "autoload-dev": { "psr-4": { "Invaise\\Tests\\": "tests/" } },
+    "extra": {
+        "laravel": {
+            "providers": ["Invaise\\Laravel\\InvaiseServiceProvider"],
+            "aliases": { "Invaise": "Invaise\\Laravel\\Facades\\Invaise" }
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": { "php-http/discovery": true }
+    },
+    "scripts": { "test": "phpunit" },
+    "minimum-stability": "stable"
+}

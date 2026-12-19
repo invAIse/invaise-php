@@ -1,0 +1,13 @@
+# invaise #764: Packagist reads tags from GitHub (the Packagist GitHub hook of invaise/invaise-php).
+# A release = a tag vX.Y.Z that matches Invaise::VERSION, after CI is green.
+name: Release check
+on:
+  push:
+    tags: ['v*']
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tag matches Invaise::VERSION
+        run: grep -q "VERSION = '${GITHUB_REF_NAME#v}'" src/Invaise.php
