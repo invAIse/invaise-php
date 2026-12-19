@@ -24,7 +24,7 @@ use Psr\Http\Message\StreamFactoryInterface;
  */
 final class Invaise
 {
-    public const VERSION = '0.1.0';
+    public const VERSION = '0.1.1';
     public const DEFAULT_BASE_URL = 'https://app.invaise.com';
 
     public readonly Checkout $checkout;

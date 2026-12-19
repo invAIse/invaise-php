@@ -1,6 +1,6 @@
 # invAIse SDK for PHP and Laravel
 
-The official [invAIse](https://invaise.com) SDK for PHP 8.1+:
+The official [invAIse](https://invaise.com) SDK for PHP 8.2+:
 
 - **Checkout**: start a hosted checkout for a product and send the buyer to it.
 - **Licences**: activate, validate and deactivate licence keys (also the SaaS check without a domain), seats, number of users.
